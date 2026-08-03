@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Local data: personal documents and generated vector store
+data/PDFs/
+data/text_files/
+data/vector_store/
+
+# Notebooks contain personal info in cell outputs from earlier experiments
+notebook/
